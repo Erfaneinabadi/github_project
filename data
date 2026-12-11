@@ -1,0 +1,42 @@
+* [33mcommit 7c616d4250bf5f7c39aff96f89d089564d79b8ff[m[33m ([m[1;31morigin/login[m[33m)[m
+[31m|[m Author: Erfaneinabadi <97347010+Erfaneinabadi@users.noreply.github.com>
+[31m|[m Date:   Fri Nov 20 04:07:27 2026 +0330
+[31m|[m 
+[31m|[m     Add initial data file with 'Data' content
+[31m|[m 
+* [33mcommit 09e7a4791880a36158d71cc561dc0ac7c8405fa6[m[33m ([m[1;32mlogin[m[33m)[m
+[31m|[m Author: Erfaneinabadi <97347010+Erfaneinabadi@users.noreply.github.com>
+[31m|[m Date:   Fri Nov 20 03:55:31 2026 +0330
+[31m|[m 
+[31m|[m     login changed
+[31m|[m 
+* [33mcommit 815ac791409cc9b7afbb2af82cd6bec770ec2ae1[m
+[31m|[m Author: Erfaneinabadi <97347010+Erfaneinabadi@users.noreply.github.com>
+[31m|[m Date:   Fri Nov 20 03:50:38 2026 +0330
+[31m|[m 
+[31m|[m     temple for login
+[31m|[m   
+*   [33mcommit 91279c0c8a4834c1efc1ee21356ef9c62a10fb90[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+[32m|[m[33m\[m  Merge: 2368fc3 940776e
+[32m|[m [33m|[m Author: Erfaneinabadi <97347010+Erfaneinabadi@users.noreply.github.com>
+[32m|[m [33m|[m Date:   Mon Nov 2 01:44:43 2026 +0330
+[32m|[m [33m|[m 
+[32m|[m [33m|[m     Merge branch 'main' of github.com:Erfaneinabadi/ts
+[32m|[m [33m|[m 
+[32m|[m * [33mcommit 940776e9e7281e442b597a4d963f215220a0d0e3[m
+[32m|[m [33m|[m Author: Erfaneinabadi <97347010+Erfaneinabadi@users.noreply.github.com>
+[32m|[m [33m|[m Date:   Thu Oct 29 03:00:41 2026 +0330
+[32m|[m [33m|[m 
+[32m|[m [33m|[m     explain
+[32m|[m [33m|[m 
+* [33m|[m [33mcommit 2368fc3f8ea8c72cc4e8a63ebd64c07a7cb691f7[m
+[33m|[m[33m/[m  Author: Erfaneinabadi <97347010+Erfaneinabadi@users.noreply.github.com>
+[33m|[m   Date:   Mon Nov 2 01:31:49 2026 +0330
+[33m|[m   
+[33m|[m       im adding it
+[33m|[m 
+* [33mcommit 01928eccbcefb7aa538d0d2e383ef9a3dcbca142[m
+  Author: Erfaneinabadi <97347010+Erfaneinabadi@users.noreply.github.com>
+  Date:   Wed Oct 28 00:51:34 2026 +0330
+  
+      Initial commit
